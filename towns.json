@@ -1,0 +1,6 @@
+{
+  "t1": {"townName":"Bucharest","postalCode":123456,"noOfPeople":200,"attestationDate":"10-10-2010"},
+  "t2": {"townName":"Cluj","postalCode":400000,"noOfPeople":120,"attestationDate":"01-01-2015"},
+  "t3": {"townName":"Iasi","postalCode":700000,"noOfPeople":80,"attestationDate":"05-05-2005"},
+  "t4": {"townName":"Timisoara","postalCode":300000,"noOfPeople":150,"attestationDate":"20-02-2012"}
+}
